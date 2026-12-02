@@ -3,7 +3,7 @@
 # A coller dans : claude.ai/code > environnement cloud > Setup script.
 # Il copie CLAUDE.md, les agents et les skills de ce repo dans ~/.claude
 # avant le demarrage de Claude Code. Il ne fait jamais echouer la session.
-# Version : 1 (changer ce numero force la reconstruction du cache)
+# Version : 2 (changer ce numero force la reconstruction du cache)
 
 REPO="https://github.com/Elssy22/claude-config.git"
 TMP="$(mktemp -d)"
